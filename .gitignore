@@ -73,3 +73,7 @@ crashlytics-build.properties
 # Temporary auto-generated Android Assets
 /[Aa]ssets/[Ss]treamingAssets/aa.meta
 /[Aa]ssets/[Ss]treamingAssets/aa/*
+Assets/Scenes/urp_scene_with_training/Lightmap-0_comp_light.exr
+Assets/Scenes/urp_scene_with_training/Lightmap-1_comp_light.exr
+Assets/Scenes/urp_scene_with_training/Lightmap-8_comp_light.exr
+Assets/Scenes/urp_scene_with_training/Lightmap-9_comp_light.exr
